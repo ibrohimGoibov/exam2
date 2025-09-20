@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Document</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="flex">
+    <div class="fl1">
+      <button><img src="./data-table.png" alt="Data Table"></button>
+      <div class="flex1">
+        <select name="" id="select" style="border: none; font-size: 17px; background-color: rgba(255, 255, 255, 0);">
+          <option value="all">All</option>
+          <option value="true">Active</option>
+          <option value="false">Inactive</option>
+        </select>
+        <div class="fl2">
+          <div class="h"></div>
+          <img src="./Search.png" alt="Search" style="margin-left: 10px;">
+          <input type="text" placeholder="Search by Project Name" id="search">
+        </div>
+      </div>
+    </div>
+    <button class="plus"><img src="./icon.png" alt="Add Icon">New project</button>
+  </div>
+
+  <dialog class="addModal">
+    <form id="addForm">
+      <input class="inp" type="text" name="image" placeholder="Image URL" />
+      <input class="inp" type="text" name="name" placeholder="Project Name" />
+      <input class="inp" type="text" name="desc" placeholder="Description" />
+      <input class="inp" type="text" name="price" placeholder="Price" />
+      <input type="hidden" name="id" />
+      <div class="butall">
+        <button type="submit" class="but but1">Save</button>
+        <button type="button" class="btnDel">Cancel</button>
+      </div>
+    </form>
+  </dialog>
+
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Project Name</th>
+        <th>PM</th>
+        <th>Status</th>
+        <th>Email</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody class="roditel"></tbody>
+  </table>
+
+  <script src="./main.js"></script>
+</body>
+</html>
